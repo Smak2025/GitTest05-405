@@ -1,5 +1,5 @@
 fun a(){
-    println("This is \"A\" functtion")
+    println("This is \"A\" function")
 }
 
 fun main() {
