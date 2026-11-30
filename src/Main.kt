@@ -1,3 +1,6 @@
+fun b(){
+    println("This is \"B\" function")
+}
 fun a(){
     println("This is \"A\" function")
 }
@@ -7,4 +10,5 @@ fun main() {
     println("Second output")
     println("Third output")
     a()
+    b()
 }
